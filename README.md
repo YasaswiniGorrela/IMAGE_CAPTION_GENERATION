@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YasaswiniGorrela/IMAGE_CAPTION_GENERATION/blob/main/notebooks/demo_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YasaswiniGorrela/IMAGE_CAPTION_GENERATION/blob/main/notebooks/image_caption_generation.ipynb)
 
 # Image Caption Generation using Vision-Language Models (VLMs)
 
@@ -58,7 +58,7 @@ Side-by-side examples illustrating reduced object hallucination and improved sce
 
 * **README.md** — Documentation, architecture, ablation & results
 * **requirements.txt** — Cross-platform Python dependencies
-* **notebooks/demo_colab.ipynb** — 1-Click Google Colab T4 live demo & benchmark
+* **notebooks/image_caption_generation.ipynb** — 1-Click Google Colab T4 live demo & benchmark
 * **src/device.py** — Auto-detects CUDA -> Apple MPS -> CPU
 * **src/data_loader.py** — Loads Flickr8k test split via Hugging Face
 * **src/models.py** — ViT-GPT2, BLIP-Base, BLIP-Large, and Proposed BLIP+CLIP Reranker
