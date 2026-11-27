@@ -47,6 +47,7 @@ def main():
     nltk.download("wordnet", quiet=True)
     nltk.download("omw-1.4", quiet=True)
     nltk.download("punkt", quiet=True)
+    nltk.download("punkt_tab", quiet=True)
 
     print(f"Loading {args.limit} Flickr8k test images...")
     samples = load_flickr8k_test(limit=args.limit)

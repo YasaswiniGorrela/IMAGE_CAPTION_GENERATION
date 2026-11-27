@@ -42,7 +42,7 @@ class BLIPBaseCaptioner:
         model_id = "Salesforce/blip-image-captioning-base"
         self.processor = BlipProcessor.from_pretrained(model_id)
         self.model = BlipForConditionalGeneration.from_pretrained(
-            model_id, torch_dtype=self.dtype
+            model_id, dtype=self.dtype
         ).to(self.device)
         self.model.eval()
 
@@ -70,7 +70,7 @@ class BLIPCLIPReranker:
         vlm_id = "Salesforce/blip-image-captioning-large"
         self.vlm_processor = BlipProcessor.from_pretrained(vlm_id)
         self.vlm_model = BlipForConditionalGeneration.from_pretrained(
-            vlm_id, torch_dtype=self.dtype
+            vlm_id, dtype=self.dtype
         ).to(self.device)
         self.vlm_model.eval()
 
@@ -113,7 +113,7 @@ class BLIPLargeCaptioner:
         model_id = "Salesforce/blip-image-captioning-large"
         self.processor = BlipProcessor.from_pretrained(model_id)
         self.model = BlipForConditionalGeneration.from_pretrained(
-            model_id, torch_dtype=self.dtype
+            model_id, dtype=self.dtype
         ).to(self.device)
         self.model.eval()
 

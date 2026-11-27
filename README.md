@@ -85,3 +85,5 @@ Side-by-side examples illustrating reduced object hallucination and improved sce
 ## 6. Limitations & Future Work
 * **CLIP Blind Spots:** CLIP ViT-B/32 can occasionally struggle with fine-grained spatial counting or small background text. Upgrading the verifier to SigLIP or CLIP ViT-L/14 is a natural next step.
 * **Inference Latency:** Batched candidate scoring or INT8 quantization can cut reranking latency by ~40% for edge deployment.
+
+- **Metric & Decoding Notes:** `CLIP ViT-B/32` is used both as the candidate reranker and evaluation scorer; pairing a separate verifier (e.g., `SigLIP` or `CLIP ViT-L/14`) and matching baseline beam widths ($K=5$) would further isolate reranking gains from beam search breadth.
