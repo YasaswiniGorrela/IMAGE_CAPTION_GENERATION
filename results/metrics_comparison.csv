@@ -1,0 +1,5 @@
+Model,BLEU-4,METEOR,ROUGE-L,CLIPScore,Latency (s/img)
+ViT-GPT2 (Baseline 1),13.35,35.92,42.56,69.99,0.16
+BLIP-Base (Baseline 2),22.56,37.43,48.09,69.48,0.132
+BLIP-Large (No Reranking),18.36,47.22,46.05,72.11,0.236
+BLIP-Large + CLIP Reranking (Proposed),19.96,47.5,47.4,75.04,0.279
